@@ -140,7 +140,7 @@ function build(d){
   if(!BOOK){$('up').textContent='Booking numbers not in yet'}else{let up=0;const stale=[];SHOWN.forEach(x=>{const b=findBook(x);if(!b)return;if(b.old)stale.push(short(x.t)+' ('+LOC[x.l][0]+')');else up++});
     $('up').innerHTML='Numbers updated <b>'+esc(whenTxt(BOOK.got||BOOK.at))+'</b> · '+(stale.length?up+' updated · <i>not updated: '+esc(stale.join(', '))+'</i>':'all '+up+' courses updated')}
   const age=Math.round((Date.now()-(C.at||d.at||0))/3600000);
-  $('ft').textContent='Course list from the booking site · checked '+(age<1?'within the last hour':age<48?age+' hours ago':Math.round(age/24)+' days ago');
+  $('ft').textContent='Course list from the booking site · checked '+(age<1?'within the last hour':age<48?age+(age===1?' hour ago':' hours ago'):Math.round(age/24)+' days ago');
   render();
 }
 function showBox(key){const x=SHOWN.find(y=>y.key===key);if(!x||x.k==='D')return;const c=LOC[x.l][1],b=findBook(x);$('bx').style.borderColor='rgb('+c+')';
