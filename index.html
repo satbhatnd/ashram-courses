@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ashram courses</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f1115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Courses">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#0f1115;color:#e8eaee;font:15px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-text-size-adjust:100%}
+body{padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 24px)}
+#top{position:sticky;top:0;z-index:3;background:#0f1115;margin:0 -14px;padding:8px 14px 6px}
+#tt{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:700}
+#tt svg{width:26px;height:26px;flex:none}
+#up{font-size:12.5px;color:#8f959e;margin-top:3px}#up b{color:#c9cdd3;font-weight:600}#up i{font-style:normal;color:#f5c56a}
+#sw{display:flex;background:#181b21;border-radius:12px;padding:3px;margin:10px 0 8px}
+#sw button{flex:1;border:0;background:none;color:#8f959e;font:600 14px/1 inherit;padding:10px 0;border-radius:9px;cursor:pointer}
+#sw button.on{background:#4fc3b5;color:#0f1115}
+#ch{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}#ch::-webkit-scrollbar{display:none}
+#ch button{flex:none;border:0;background:#181b21;color:#c9cdd3;font:500 13.5px/1 inherit;padding:9px 13px;border-radius:99px;cursor:pointer;white-space:nowrap}
+#ch button.on{background:#e8eaee;color:#0f1115}
+#ch button i{font-style:normal;font-size:11px;font-weight:700;background:rgba(127,127,127,.3);border-radius:99px;padding:2px 6px;margin-left:6px;vertical-align:1px}
+.gh{font-size:15px;font-weight:700;margin:16px 0 6px;display:flex;justify-content:space-between;align-items:baseline}.gh span{font-size:12.5px;font-weight:400;color:#8f959e}
+.cd{border-radius:11px;padding:9px 11px;margin:7px 0;border:1px solid;cursor:pointer}
+.cn{font-weight:650;line-height:1.25;display:flex;gap:8px;align-items:flex-start}.cn>span:first-child{flex:1}
+.cm{font-size:12.5px;color:#c9cdd3;margin-top:3px;display:flex;justify-content:space-between;gap:8px}
+.tg{display:inline-block;font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;margin-right:5px;white-space:nowrap}
+.now{color:#0f1115;background:#f5c56a}.soon{color:#f5c56a;padding-left:0}
+.bk{flex:none;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;background:#e8eaee;color:#0f1115}
+.bk.old{background:transparent;color:#e8eaee;box-shadow:inset 0 0 0 1.5px #f5c56a}
+.none{color:#6f757e;font-size:13px;margin:4px 0 0}
+#msg{color:#8f959e;text-align:center;margin:60px 20px;font-size:15px}
+#ft{color:#6f757e;font-size:12px;text-align:center;margin-top:22px}
+#ov{position:fixed;inset:0;background:rgba(15,17,21,.7);display:none;align-items:flex-end;justify-content:center;z-index:9}
+#bx{width:100%;max-width:560px;max-height:86vh;overflow-y:auto;background:#181b21;border-top:3px solid;border-radius:18px 18px 0 0;padding:16px 16px calc(env(safe-area-inset-bottom) + 20px)}
+#bx .h{display:flex;justify-content:space-between;gap:10px;font-size:17px;font-weight:650}
+#bx .x{border:0;background:#2a2e35;color:#e8eaee;font-size:15px;width:34px;height:34px;border-radius:50%;flex:none;cursor:pointer}
+#bx .d{font-size:13px;color:#8f959e;margin-top:3px}
+#bx .n{font-size:44px;font-weight:600;line-height:1.05;margin:12px 0 2px}#bx .n span{font-size:14px;color:#c9cdd3;font-weight:400;margin-left:6px}
+#bx .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;font-size:12px;color:#8f959e;margin-top:8px}#bx .g b{display:block;font-size:19px;color:#e8eaee;font-weight:600}
+#bx .r{font-size:13.5px;color:#c9cdd3;margin-top:12px}
+#bx .tc{margin-top:14px;border-top:1px solid #2a2e35;padding-top:10px;font-size:14px}
+#bx .th{color:#8f959e;font-size:12.5px;margin-bottom:5px}
+#bx .tl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;padding:3px 0}#bx .tl>span:first-child{color:#8f959e}
+#bx .ok{color:#7fd17f}#bx .nc{color:#8f959e;font-size:.88em}
+#bx .w{font-size:12px;color:#6f757e;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="top">
+<div id="tt"><svg viewBox="0 0 24 24" fill="none" stroke="#4fc3b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2"/></svg>Ashram courses</div>
+<div id="up">Loading…</div>
+<div id="sw"><button id="bm" type="button">By month</button><button id="ba" type="button">By ashram</button></div>
+<div id="ch"></div>
+</div>
+<div id="list"><div id="msg">Loading the course list…</div></div>
+<div id="ft"></div>
+<div id="ov"><div id="bx"></div></div>
+<script>
+{
+const LOC={N:['Neyyar Dam','64,135,64'],M:['Madurai','206,14,14'],G:['Gudur','150,98,52'],U:['Uttarkashi','69,140,232'],S:['Guru days','210,110,10']};
+const ORDER=['N','M','G','U','S'];
+const GURU=[['Swami Sivananda','Jayanti',9,8,1887],['Swami Sivananda','Mahasamadhi',7,14,1963],['Swami Vishnudevananda','Jayanti',12,31,1927],['Swami Vishnudevananda','Mahasamadhi',11,9,1993]];
+const WD=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],MF=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ord=n=>{const v=n%100;return n+(v>10&&v<14?'th':(['th','st','nd','rd'][n%10]||'th'))};
+const dt=s=>{const p=String(s).split('-');return new Date(+p[0],+p[1]-1,+p[2])};
+const short=t=>t.replace(/Detoxification/,'Detox').replace(/Advanced Teachers’? ?Training Course|Advanced Teachers' Training Course/,'Advanced TTC').replace(/ Programme$/,'');
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function guru(y0){const o=[];[y0,y0+1].forEach(y=>GURU.forEach(g=>{const d=new Date(y,g[2]-1,g[3]);o.push({t:g[0]+'’s '+ord(y-g[4])+' '+g[1],l:'S',k:'D',s:d,e:d})}));return o}
+function kind(t){t=t.toLowerCase();if(/advanced|attc/.test(t))return'attc';if(/teachers|\bttc\b/.test(t))return'ttc';if(/adapted|asyc/.test(t))return'asyc';if(/hormone/.test(t))return'hormone';if(/chikitsa/.test(t))return'chikitsa';if(/ayurveda|\bawc\b/.test(t))return'awc';if(/sadhana/.test(t))return'sadhana';if(/teen/.test(t))return'teens';if(/kid/.test(t))return'kids';if(/panchakarma|\bpdp\b/.test(t))return'pdp';if(/peace/.test(t))return'peace';return t.split(/\W+/)[0]}
+function rmon(c){const m=/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*-\s*(\d{4})/i.exec(c);return m?{m:['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m[1].toLowerCase()),y:+m[2]}:null}
+let DATA=null,BOOK=null,TEACH=null,SHOWN=[],ALL=[],MONTHS=[],TODAY=null;
+let mode=store.get('ac-mode')==='ashram'?'ashram':'month',selM=+(store.get('ac-month')||0),selA=store.get('ac-ashram')||'N';
+function findBook(x){if(!BOOK||!BOOK.rows||x.k==='D')return null;const k=kind(x.t),c=BOOK.rows.filter(r=>r.l===x.l&&kind(r.c)===k);if(!c.length)return null;
+  const dated=c.filter(r=>rmon(r.c)),mo=x.s.getMonth(),yr=x.s.getFullYear();
+  let hit=dated.filter(r=>{const q=rmon(r.c);return q.m===mo&&q.y===yr});
+  if(!hit.length)hit=dated.filter(r=>rmon(r.c).m===mo);
+  if(!hit.length){const nd=c.filter(r=>!rmon(r.c));if(nd.length===1)hit=nd}
+  if(!hit.length){const mi=yr*12+mo;let best=null,bd=9;dated.forEach(r=>{const q=rmon(r.c);let dm=Math.abs(q.y*12+q.m-mi);if(dm>1)dm=Math.min(dm,Math.abs(q.m-mo));if(dm>1||dm>=bd)return;
+    const taken=SHOWN.some(y=>y!==x&&y.l===x.l&&kind(y.t)===k&&y.s.getMonth()===q.m);if(!taken){best=r;bd=dm}});if(best)hit=[best]}
+  if(!hit.length)return null;
+  return hit.reduce((a,r)=>({f:a.f+(+r.f||0),i:a.i+(+r.i||0),s:a.s+(+r.s||0),t:a.t+(+r.t||0),x:a.x+(+r.x||0),r:[a.r,r.r].filter(Boolean).join(' · '),old:a.old||!!(BOOK.tue&&r.tue&&r.tue!==BOOK.tue),otue:(r.tue&&r.tue!==BOOK.tue)?r.tue:a.otue}),{f:0,i:0,s:0,t:0,x:0,r:'',old:false,otue:''})}
+const tl=l=>/madurai/i.test(l)?'M':/^nd$|neyyar/i.test(l)?'N':/netala|uttarkashi/i.test(l)?'U':/gudur/i.test(l)?'G':'';
+function findT(x){if(!TEACH||!TEACH.rows)return null;let best=null,bd=4;TEACH.rows.forEach(r=>{if(!r.s||tl(r.loc)!==x.l)return;const dd=Math.abs((dt(r.s)-x.s)/864e5);if(dd<bd){bd=dd;best=r}});return best}
+const RN={'B Gita':'Bhagavad Gita'};
+function names(segs){segs=(segs||[]).filter(z=>z.c!=='B');const g=segs.filter(z=>z.c==='G');if(g.length)return g.map(z=>'<span class="ok">'+esc(z.t)+' ✓</span>').join(', ');return segs.map(z=>esc(z.t)+' <span class="nc">('+(z.c==='R'?'invited':'not confirmed')+')</span>').join(', ')}
+function teachHtml(x){const t=findT(x);if(!t)return TEACH&&!TEACH.ok?'<div class="tc"><div class="th">Teachers: the sheet could not be read yet</div></div>':'';
+  let lines=(t.roles||[]).map(r=>{const n=names(r.s);return n?'<div class="tl"><span>'+esc(RN[r.h]||r.h)+'</span><span>'+n+'</span></div>':''}).join('');
+  if(t.tr&&t.tr.length){const n=names(t.tr);if(n)lines+='<div class="tl"><span>Translators</span><span>'+n+'</span></div>'}
+  return lines?'<div class="tc"><div class="th">Teachers</div>'+lines+'</div>':''}
+const dTxt=iso=>{const d=dt(iso);return'Tuesday '+d.getDate()+' '+MO[d.getMonth()]};
+const tueTxt=()=>BOOK&&BOOK.tue?'Report of '+dTxt(BOOK.tue):'';
+function whenTxt(ms){const d=new Date(ms),h=d.getHours(),m=d.getMinutes();return WD[d.getDay()].slice(0,3)+' '+d.getDate()+' '+MO[d.getMonth()]+', '+((h%12)||12)+':'+(m<10?'0':'')+m+' '+(h<12?'AM':'PM')}
+function card(x,sub){const c=LOC[x.l][1],run=x.s<=TODAY,dl=Math.round((x.s-TODAY)/864e5),len=Math.round((x.e-x.s)/864e5)+1,bk=findBook(x);
+  const tag=run?'<span class="tg now">'+(x.k==='D'?'today':'on now')+'</span>':(dl<=14?'<span class="tg soon">in '+dl+'d</span>':'');
+  const prog=x.k==='P'?'<span class="tg" style="background:rgba('+c+',.35);color:#fff">Programme</span>':'';
+  const when=x.k==='D'?x.s.getDate()+' '+MO[x.s.getMonth()]+' · '+WD[x.s.getDay()]:x.s.getDate()+' '+MO[x.s.getMonth()]+' – '+x.e.getDate()+' '+MO[x.e.getMonth()]+' · '+len+' days';
+  return '<div class="cd" data-key="'+esc(x.key)+'" style="background:rgba('+c+','+(x.k==='D'?.3:.16)+');border-color:rgba('+c+','+(x.k==='D'?1:.7)+')"><div class="cn"><span>'+esc(short(x.t))+'</span>'+(bk?'<span class="bk'+(bk.old?' old':'')+'">'+bk.t+'</span>':'')+'</div><div class="cm"><span>'+tag+prog+when+'</span>'+(sub?'<span style="color:rgb('+c+');filter:brightness(1.5);font-weight:600;white-space:nowrap">'+sub+'</span>':'')+'</div></div>'}
+function monthOf(x){const s=x.s<TODAY?TODAY:x.s;return MONTHS.findIndex(m=>m.getFullYear()===s.getFullYear()&&m.getMonth()===s.getMonth())}
+function render(){
+  if(!DATA)return;
+  $('bm').classList.toggle('on',mode==='month');$('ba').classList.toggle('on',mode==='ashram');
+  if(selM<0||selM>=MONTHS.length)selM=0;if(!LOC[selA]||selA==='S')selA='N';
+  if(mode==='month'){
+    $('ch').innerHTML=MONTHS.map((m,i)=>'<button type="button" data-m="'+i+'" class="'+(i===selM?'on':'')+'">'+MO[m.getMonth()]+'<i>'+SHOWN.filter(x=>x.k!=='D'&&monthOf(x)===i).length+'</i></button>').join('');
+    const inM=SHOWN.filter(x=>monthOf(x)===selM),m=MONTHS[selM];
+    let h='<div class="gh">'+MF[m.getMonth()]+' '+m.getFullYear()+'<span>'+inM.filter(x=>x.k!=='D').length+' courses and programmes</span></div>';
+    ORDER.forEach(l=>{const g=inM.filter(x=>x.l===l);if(!g.length)return;h+='<div class="gh" style="color:rgb('+LOC[l][1]+');filter:brightness(1.45)">'+LOC[l][0]+'</div>'+g.map(x=>card(x,'')).join('')});
+    if(!inM.length)h+='<p class="none">No courses this month.</p>';
+    $('list').innerHTML=h;
+  }else{
+    $('ch').innerHTML=ORDER.filter(l=>l!=='S').map(l=>'<button type="button" data-a="'+l+'" class="'+(l===selA?'on':'')+'" style="'+(l===selA?'background:rgb('+LOC[l][1]+');color:#fff':'')+'">'+LOC[l][0]+'<i>'+SHOWN.filter(x=>x.l===l).length+'</i></button>').join('');
+    let h='';
+    MONTHS.forEach((m,i)=>{const g=SHOWN.filter(x=>(x.l===selA||x.l==='S')&&monthOf(x)===i);h+='<div class="gh">'+MF[m.getMonth()]+' '+m.getFullYear()+'<span>'+g.filter(x=>x.k!=='D').length+'</span></div>';
+      h+=g.length?g.map(x=>card(x,x.k==='D'?'Guru day':'')).join(''):'<p class="none">No courses</p>'});
+    const has=SHOWN.some(x=>x.l===selA);
+    if(!has){const nx=ALL.filter(x=>x.l===selA&&x.s>TODAY).sort((a,b)=>a.s-b.s)[0];h='<p class="none" style="margin-top:14px">'+(nx?'Nothing in the next six months. Next: '+esc(short(nx.t))+', '+nx.s.getDate()+' '+MO[nx.s.getMonth()]+' '+nx.s.getFullYear()+'.':'No courses listed for '+LOC[selA][0]+'.')+'</p>'+h}
+    $('list').innerHTML=h;
+  }
+}
+function build(d){
+  DATA=d;const C=d.courses||{};BOOK=C.book||null;TEACH=d.teachers||null;
+  TODAY=new Date();TODAY.setHours(0,0,0,0);const lim=new Date(TODAY.getFullYear(),TODAY.getMonth()+6,0);
+  ALL=(C.items||[]).filter(x=>!/panchakarma/i.test(x.t)&&LOC[x.l]).map(x=>({t:x.t,l:x.l,k:x.k,s:dt(x.s),e:dt(x.e)})).concat(guru(TODAY.getFullYear()));
+  SHOWN=ALL.filter(x=>x.e>=TODAY&&x.s<=lim).sort((a,b)=>a.s-b.s||ORDER.indexOf(a.l)-ORDER.indexOf(b.l));
+  SHOWN.forEach(x=>{x.key=x.l+x.s.getTime()+'|'+x.t});
+  MONTHS=[];for(let i=0;i<6;i++)MONTHS.push(new Date(TODAY.getFullYear(),TODAY.getMonth()+i,1));
+  if(!BOOK){$('up').textContent='Booking numbers not in yet'}else{let up=0;const stale=[];SHOWN.forEach(x=>{const b=findBook(x);if(!b)return;if(b.old)stale.push(short(x.t)+' ('+LOC[x.l][0]+')');else up++});
+    $('up').innerHTML='Numbers updated <b>'+esc(whenTxt(BOOK.got||BOOK.at))+'</b> · '+(stale.length?up+' updated · <i>not updated: '+esc(stale.join(', '))+'</i>':'all '+up+' courses updated')}
+  const age=Math.round((Date.now()-(C.at||d.at||0))/3600000);
+  $('ft').textContent='Course list from the booking site · checked '+(age<1?'within the last hour':age<48?age+' hours ago':Math.round(age/24)+' days ago');
+  render();
+}
+function showBox(key){const x=SHOWN.find(y=>y.key===key);if(!x||x.k==='D')return;const c=LOC[x.l][1],b=findBook(x);$('bx').style.borderColor='rgb('+c+')';
+  let h='<div class="h"><span>'+esc(short(x.t))+'<br><span style="color:rgb('+c+');filter:brightness(1.5);font-size:14px">'+LOC[x.l][0]+'</span></span><button class="x" type="button" data-close="1" aria-label="Close">✕</button></div><div class="d">'+x.s.getDate()+' '+MO[x.s.getMonth()]+' – '+x.e.getDate()+' '+MO[x.e.getMonth()]+' '+x.e.getFullYear()+'</div>';
+  if(b)h+='<div class="n">'+b.t+'<span>booked</span></div><div class="g"><div>Foreign<b>'+b.f+'</b></div><div>India<b>'+b.i+'</b></div><div>Scholarship<b>'+b.s+'</b></div><div>Cancelled<b>'+b.x+'</b></div></div>'+(b.r?'<div class="r">'+esc(b.r)+'</div>':'')+teachHtml(x)+'<div class="w">'+(b.old?'<span style="color:#f5c56a">Not in this week’s report</span> · number from the report of '+esc(dTxt(b.otue)):esc(tueTxt())+(BOOK.got?' · updated '+esc(whenTxt(BOOK.got)):''))+'</div>';
+  else h+=teachHtml(x)+'<div class="r" style="margin-top:16px">'+(BOOK?'No booking report for this one.':'The booking report hasn’t come in yet.')+'</div>'+(BOOK?'<div class="w">'+esc(tueTxt())+'</div>':'');
+  $('bx').innerHTML=h;$('ov').style.display='flex';$('bx').scrollTop=0}
+function closeBox(){$('ov').style.display='none'}
+document.addEventListener('click',e=>{const t=e.target;
+  if(t.closest('[data-close]')){closeBox();return}
+  if(t.closest('#bx'))return;if(t.closest('#ov')){closeBox();return}
+  if(t.closest('#bm')){mode='month';store.set('ac-mode',mode);render();scrollTo(0,0);return}
+  if(t.closest('#ba')){mode='ashram';store.set('ac-mode',mode);render();scrollTo(0,0);return}
+  const mb=t.closest('[data-m]');if(mb){selM=+mb.dataset.m;store.set('ac-month',String(selM));render();scrollTo(0,0);return}
+  const ab=t.closest('[data-a]');if(ab){selA=ab.dataset.a;store.set('ac-ashram',selA);render();scrollTo(0,0);return}
+  const cd=t.closest('.cd[data-key]');if(cd)showBox(cd.dataset.key)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox()});
+const b64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+function keyText(){const q=new URLSearchParams(location.search).get('k')||(location.hash.length>1?location.hash.slice(1):'');if(q){store.set('ac-key',q);return q}return store.get('ac-key')}
+async function open(enc,k){const key=await crypto.subtle.importKey('raw',b64(k),'AES-GCM',false,['decrypt']);const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(enc.iv)},key,b64(enc.d));return JSON.parse(new TextDecoder().decode(plain))}
+async function load(){
+  const k=keyText();if(!k){$('list').innerHTML='<div id="msg">This link is not complete. Please open the full link you were sent.</div>';$('up').textContent='';return}
+  let enc=null,cached=false;
+  try{const r=await fetch('data.enc?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;enc=await r.json();store.set('ac-enc',JSON.stringify(enc))}
+  catch(e){const s=store.get('ac-enc');if(s){enc=JSON.parse(s);cached=true}}
+  if(!enc){if(!DATA)$('list').innerHTML='<div id="msg">Could not load the course list. Check the internet connection and open the link again.</div>';return}
+  try{build(await open(enc,k));if(cached)$('ft').textContent+=' · offline copy'}
+  catch(e){if(!DATA)$('list').innerHTML='<div id="msg">This link does not match the course list. Please ask for the latest link.</div>'}
+}
+load();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+setInterval(()=>{if(!document.hidden)load()},30*60*1000);
+}
+</script>
+</body>
+</html>
